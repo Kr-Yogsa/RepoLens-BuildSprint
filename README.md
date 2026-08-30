@@ -51,29 +51,16 @@ When developers or students encounter an unfamiliar codebase, understanding its 
 
 ## System Architecture
 
-``mermaid
-graph TD
-    A[GitHub Repo URL] --> B[GitHub Scanner Engine]
-    B --> C[Metadata & File Tree Parser]
-    B --> D[Dependency & AST Extractor]
-    
-    C --> E[SkillPatch Audit Engine]
-    D --> E
-    
-    E --> F[Architecture & Health Metrics]
-    E --> G[Maintainability Benchmarks]
-    
-    F --> H[AI Reasoning Engine]
-    G --> H
-    
-    H --> I[NVIDIA Llama-3.1 & Gemini LLMs]
-    
-    I --> J[Overview & AI Insights]
-    I --> K[SkillPatch Health Audit]
-    I --> L[Ask RepoLens Q&A Engine]
-    I --> M[Student & Interview Hub]
-``
----
+`## System Architecture Pipeline
+
+The RepoLens engine processes repositories through a 4-tier pipeline:
+
+| Tier | Component | Functionality |
+| :--- | :--- | :--- |
+| **1. Ingestion** | **GitHub Scanner Engine** | Fetches repository metadata, directory trees, and parses AST dependency descriptors (package.json, equirements.txt). |
+| **2. Audit** | **SkillPatch Audit Engine** | Evaluates multi-dimensional quality benchmarks (Architecture, Documentation, Maintainability, Dependency Health). |
+| **3. Reasoning** | **AI Inference Pipeline** | Utilizes NVIDIA Llama-3.1 and Gemini LLMs to synthesize codebase architecture, data flow, and student onboarding guides. |
+| **4. Interface** | **RepoLens Intelligence Dashboard** | Renders visual architecture flows, interactive VS Code style file trees, Ask RepoLens QA, and PDF reports. |
 
 ## LatentCode & SkillPatch Integration
 
