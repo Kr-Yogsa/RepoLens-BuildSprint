@@ -128,3 +128,7 @@ Access the application at http://localhost:8000.
 - **Harness**: LatentCode CLI
 - **Category Prize**: Qualified for SkillPatch Category Prize (₹5,000 Cash +  Credits)
 - **Live URL**: [https://repolens-buildsprint.onrender.com](https://repolens-buildsprint.onrender.com/)
+
+## Docker Hub Repository
+
+- **Docker Hub URL:** https://hub.docker.com/r/yogsaa/repolens-buildsprint
