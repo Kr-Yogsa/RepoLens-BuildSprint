@@ -51,36 +51,27 @@ When developers or students encounter an unfamiliar codebase, understanding its 
 
 ## System Architecture
 
-`	ext
-                               ┌──────────────────┐
-                               │  GitHub Repo URL │
-                               └────────┬─────────┘
-                                        │
-                                        ▼
-                          ┌───────────────────────────┐
-                          │   GitHub Scanner Engine   │
-                          │ - Metadata & Tree Fetcher │
-                          │ - AST & Dependency Parser │
-                          └─────────────┬─────────────┘
-                                        │
-                                        ▼
-                          ┌───────────────────────────┐
-                          │   SkillPatch Audit Engine │
-                          │ - Architecture & Health   │
-                          │ - Maintainability & Docs  │
-                          └─────────────┬─────────────┘
-                                        │
-                                        ▼
-                          ┌───────────────────────────┐
-                          │    AI Reasoning Engine    │
-                          │ - NVIDIA Llama-3.1 / Gemini│
-                          │ - Architecture Generator  │
-                          │ - Q&A & Interview Prep    │
-                          └─────────────┬─────────────┘
-                                        │
-             ┌──────────────────────────┼──────────────────────────┐
-             ▼                          ▼                          ▼
-      Overview & AI           SkillPatch Audit           Ask RepoLens Q&A
+`mermaid
+graph TD
+    A[GitHub Repo URL] --> B[GitHub Scanner Engine]
+    B --> C[Metadata & File Tree Parser]
+    B --> D[Dependency & AST Extractor]
+    
+    C --> E[SkillPatch Audit Engine]
+    D --> E
+    
+    E --> F[Architecture & Health Metrics]
+    E --> G[Maintainability Benchmarks]
+    
+    F --> H[AI Reasoning Engine]
+    G --> H
+    
+    H --> I[NVIDIA Llama-3.1 & Gemini LLMs]
+    
+    I --> J[Overview & AI Insights]
+    I --> K[SkillPatch Health Audit]
+    I --> L[Ask RepoLens Q&A Engine]
+    I --> M[Student & Interview Hub]
 ``n
 ---
 
