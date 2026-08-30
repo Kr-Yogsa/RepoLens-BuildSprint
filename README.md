@@ -51,7 +51,7 @@ When developers or students encounter an unfamiliar codebase, understanding its 
 
 ## System Architecture
 
-`mermaid
+``mermaid
 graph TD
     A[GitHub Repo URL] --> B[GitHub Scanner Engine]
     B --> C[Metadata & File Tree Parser]
@@ -72,7 +72,7 @@ graph TD
     I --> K[SkillPatch Health Audit]
     I --> L[Ask RepoLens Q&A Engine]
     I --> M[Student & Interview Hub]
-``n
+``
 ---
 
 ## LatentCode & SkillPatch Integration
@@ -93,7 +93,7 @@ python -m venv .venv
 .\.venv\Scripts\activate
 pip install -r requirements.txt
 python main.py
-``n
+``
 Backend will run at http://127.0.0.1:8000.
 
 ### 2. Frontend Setup (React + Vite)
@@ -102,7 +102,7 @@ Backend will run at http://127.0.0.1:8000.
 cd frontend
 npm install
 npm run dev
-``n
+``
 Frontend will run at http://localhost:5173.
 
 ---
@@ -117,7 +117,7 @@ docker build -t repolens .
 
 # Run Container
 docker run -p 8000:8000 -e NVIDIA_API_KEY=your_nvidia_key repolens
-``n
+``
 Access the application at http://localhost:8000.
 
 ---
